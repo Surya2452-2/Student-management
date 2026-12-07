@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/dashboard", "destination": "/index.html" },
+    { "source": "/students", "destination": "/index.html" },
+    { "source": "/students/import", "destination": "/index.html" },
+    { "source": "/students/new", "destination": "/index.html" },
+    { "source": "/students/:id/edit", "destination": "/index.html" },
+    { "source": "/students/:id", "destination": "/index.html" },
+    { "source": "/courses", "destination": "/index.html" },
+    { "source": "/departments", "destination": "/index.html" },
+    { "source": "/activity", "destination": "/index.html" },
+    { "source": "/settings", "destination": "/index.html" },
+    { "source": "/profile", "destination": "/index.html" }
+  ]
+}
